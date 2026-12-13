@@ -12,7 +12,7 @@ public class A5_SortColors_DutchNF {
     *   low: Position where the next 0 should go.
     *   mid: Current element we are checking.
     *   high: Position where the next 2 should go.
-    *
+
     *   We traverse the array using mid:
     *     1. If we find 0, swap it with low and move both pointers forward.
     *     2. If we find 1, it is already in the correct region, so just move mid.
